@@ -1,0 +1,606 @@
+{
+ "messages": [
+  {
+   "received_at": "2026-12-06T17:42:00Z",
+   "sender": "VM-HDFCBANK",
+   "body": "Rs 1,499.00 debited from A/c XX4321 on 06-12-26 to VPA swiggy@ybl (UPI Ref 641233981257). Avl Bal INR 21,408.53. Not you? Call 18002586161",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-06T16:10:00Z",
+   "sender": "VM-HDFCBANK",
+   "body": "Rs 350.00 sent to VPA auto@ybl from A/c XX4321. UPI Ref 641233982001. Avl Bal INR 21,058.53",
+   "direction": "out",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-06T16:08:00Z",
+   "sender": "VM-HDFCBANK",
+   "body": "483920 is your OTP for HDFC Bank NetBanking login. Valid for 10 mins. Do NOT share with anyone, not even bank staff.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-06T15:51:00Z",
+   "sender": "+919845012345",
+   "body": "Reached home. Will call you after dinner, ma is asking about Sunday lunch",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-06T14:12:00Z",
+   "sender": "AD-AMAZON",
+   "body": "Your Amazon order #402-3882910-1123456 has been delivered. Rate your experience: amzn.in/d/9fGh2k",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-06T13:30:00Z",
+   "sender": "AD-EKART",
+   "body": "Your Flipkart shipment FMPC2041883210 is out for delivery today between 2 PM - 6 PM. Keep OTP 3311 ready for handover.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-06T11:05:00Z",
+   "sender": "VM-ICICIBANK",
+   "body": "Rs 250.00 debited from your ICICI Bank A/c XX7742 on 06-Dec-26 to VPA chai_point@okaxis. Avl Bal Rs 48,190.22",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-06T09:47:00Z",
+   "sender": "AD-BLUEDART",
+   "body": "Shipment 78123456 from Myntra is out for delivery. Our executive will call before arriving. Blue Dart.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-06T08:15:00Z",
+   "sender": "AD-JIO",
+   "body": "Your Jio recharge of Rs 349 is successful. 2.5GB/day + unlimited calls valid till 05-01-2027. Enjoy!",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-05T21:30:00Z",
+   "sender": "AD-NETFLIX",
+   "body": "Your Netflix plan renews on 09 Dec. This month's charge: Rs 649. Manage at netflix.com/account",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-05T19:04:00Z",
+   "sender": "VM-KOTAKB",
+   "body": "Rs 899.00 spent on your Kotak Debit Card ending 6621 at ZOMATO on 05-Dec-26. Avl Bal Rs 12,004.10",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-05T18:22:00Z",
+   "sender": "AD-ZOMATO",
+   "body": "Order from Third Wave Coffee delivered. Loved it? Rate your order and get 30 Zomato credits.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-05T16:40:00Z",
+   "sender": "VM-AXISBK",
+   "body": "INR 2,150.00 debited from A/c XX9012 on 05-12-26 (UPI/P2M/511998231/UBER INDIA). Avl Bal INR 88,204.11",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-05T14:10:00Z",
+   "sender": "AD-DELHIVERY",
+   "body": "Your package AWB 11829374655 from Nykaa is in transit and will reach the Bengaluru hub by 07 Dec.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-05T12:55:00Z",
+   "sender": "VM-SBIINB",
+   "body": "Dear Customer, your A/c XX4409 has been credited with Rs 45,000.00 on 05Dec26 by NEFT (SALARY NOV 2026). Bal Rs 61,882.90",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-05T12:00:00Z",
+   "sender": "+919845012345",
+   "body": "Yes, booked. PNR 4512879032. Reaching by 8.",
+   "direction": "out",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-05T10:30:00Z",
+   "sender": "+919886745231",
+   "body": "Did you book the train tickets? Let me know so I can plan leave",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-05T09:15:00Z",
+   "sender": "AD-SWIGGY",
+   "body": "Flash deal: 50% OFF up to Rs 100 on your next order. Code FLASH50. Order in 60 mins. T&C apply",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-05T08:00:00Z",
+   "sender": "VM-HDFCBANK",
+   "body": "Your HDFC Bank Credit Card XX3344 statement for Nov 2026 has been generated. Total due Rs 18,420.00, minimum due Rs 921.00, due date 25-12-2026.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-04T22:12:00Z",
+   "sender": "AD-FLIPKART",
+   "body": "Big Billion Days are back! Up to 70% off on electronics. Sale starts tonight at 12 AM. Shop now on the app.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-04T20:05:00Z",
+   "sender": "VM-PAYTM",
+   "body": "Rs 1,200.00 paid to IRCTC via Paytm UPI. Txn ID 418293746510. Ref 4512879032. Balance Rs 3,102.45",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-04T18:50:00Z",
+   "sender": "+919845012345",
+   "body": "Will come Saturday morning, tell amma not to cook",
+   "direction": "out",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-04T18:45:00Z",
+   "sender": "+919845012345",
+   "body": "Amma is feeling better today. She asked if you are coming for the weekend",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-04T17:20:00Z",
+   "sender": "AD-IRCTC",
+   "body": "PNR 4512879032 Confirmed. Train 12627 KARNATAKA EXP, SBC to NDLS, 20-Dec-2026 19:20, Coach S4 Seat 32 (Confirmed). Happy journey!",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-04T15:08:00Z",
+   "sender": "VM-ICICIBANK",
+   "body": "Your OTP for ICICI Bank credit card transaction of Rs 4,999.00 at CROMA is 771204. Valid 10 mins. Do not share.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-04T13:34:00Z",
+   "sender": "AD-UBER",
+   "body": "You rode with Uber on 04 Dec. Total: Rs 284.00. Rate your driver Ramesh to help him improve.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-04T11:00:00Z",
+   "sender": "AD-OLACABS",
+   "body": "Your Ola Auto is arriving in 3 mins. OTP 4821. Vehicle KA05 HJ 4421",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-03T21:15:00Z",
+   "sender": "+919812345678",
+   "body": "Congratulations! You have won Rs 25,00,000 in the Jio Lucky Draw 2026. Claim your prize within 24 hrs at jio-winner.in/claim or your prize will lapse.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-03T19:40:00Z",
+   "sender": "VM-HDFCBANK",
+   "body": "Rs 5,000.00 debited from A/c XX4321 on 03-12-26 to VPA zerodha@hdfcbank (UPI Ref 509123746501). Avl Bal INR 22,907.53",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-03T18:30:00Z",
+   "sender": "AD-HOTSTAR",
+   "body": "JioHotstar Premium at Rs 149/month for 3 months. Watch IPL, movies and more. Offer ends in 2 days.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-03T16:22:00Z",
+   "sender": "VM-YESBNK",
+   "body": "Your YES BANK Credit Card XX8820 has a bill of Rs 6,420.00 due on 18 Dec 2026. Pay now via UPI to avoid late fees.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-03T14:05:00Z",
+   "sender": "AD-MYNTRA",
+   "body": "New arrivals are here! Flat 40% off on ethnic wear. Use code FESTIVE40. Limited period offer.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-03T12:40:00Z",
+   "sender": "+919886745231",
+   "body": "Shall I pick you up at the airport on the 20th? Flight lands 21:40 right?",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-03T10:10:00Z",
+   "sender": "AD-BLUEDART",
+   "body": "Your Blue Dart shipment 78234512 has been delivered to reception. Thank you for choosing Blue Dart.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-03T09:00:00Z",
+   "sender": "VM-AIRTEL",
+   "body": "Your Airtel postpaid bill of Rs 999 has been generated for the cycle ending 30 Nov. Pay by 12 Dec 2026 to avoid late fee.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-02T22:40:00Z",
+   "sender": "VM-AXISBK",
+   "body": "Rs 749.00 debited from A/c XX9012 on 02-12-26 to VPA netflix@axisbank. Avl Bal INR 90,354.11",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-02T20:30:00Z",
+   "sender": "+919845012345",
+   "body": "Happy birthday Meera! Sorry I could not make it, will come by next week",
+   "direction": "out",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-02T20:12:00Z",
+   "sender": "+919845012345",
+   "body": "Happy birthday to Meera! We are cutting cake at 8, come over if you can",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-02T18:30:00Z",
+   "sender": "AD-AMAZON",
+   "body": "Your Amazon package with OTP 8842 will be delivered today. Share the OTP only at the time of delivery.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-02T16:00:00Z",
+   "sender": "VM-SBIINB",
+   "body": "Rs 120.00 debited from A/c XX4409 on 02Dec26 to SBI ATM CASH WITHDRAWAL. Bal Rs 16,882.90",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-02T14:35:00Z",
+   "sender": "AD-INCOME TAX",
+   "body": "Your PAN is not linked to Aadhaar. Your account will be blocked within 48 hours. Update KYC immediately at incometax-verify.in",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-02T11:20:00Z",
+   "sender": "VM-PAYTM",
+   "body": "Rs 2,340.00 paid to BESCOM via Paytm. Txn ID 440192837465. Your electricity bill for Nov 2026 is settled.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-02T09:45:00Z",
+   "sender": "AD-INDIGO",
+   "body": "Your IndiGo booking 6E-2143 (BLR-DEL) on 20 Dec is confirmed. Web check-in opens 48 hrs before departure.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-01T21:00:00Z",
+   "sender": "VM-KOTAKB",
+   "body": "Rs 15,000.00 credited to your Kotak A/c XX6621 on 01-12-26 by IMPS from RAHUL SHARMA. Avl Bal Rs 27,004.10",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-01T19:30:00Z",
+   "sender": "AD-ZOMATO",
+   "body": "Your Zomato Gold membership is expiring in 3 days. Renew at Rs 149 and keep free deliveries.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-01T17:45:00Z",
+   "sender": "+919812345678",
+   "body": "Dear customer, your KYC is pending and your account will be blocked. Share the OTP sent to your number with our bank officer to complete verification.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-01T15:15:00Z",
+   "sender": "VM-HDFCBANK",
+   "body": "Use 662941 as your verification code for HDFC Bank UPI registration. Valid for 5 mins. Never share this code.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-01T12:00:00Z",
+   "sender": "AD-DELHIVERY",
+   "body": "Your Delhivery shipment 11829374655 (Nykaa) has been picked up from the seller and is on its way.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-01T10:30:00Z",
+   "sender": "VM-ICICIBANK",
+   "body": "Rs 1,299.00 debited from your ICICI Bank A/c XX7742 on 01-Dec-26 to VPA bigbasket@ybl. Avl Bal Rs 48,440.22",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-12-01T08:20:00Z",
+   "sender": "AD-MAKEMYTRIP",
+   "body": "Flat Rs 2,000 off on domestic flights. Book before 8 Dec with code MMT2000. T&C apply.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-30T20:10:00Z",
+   "sender": "AD-EKART",
+   "body": "Your Flipkart order OD41288392019283 has been shipped. Track: ekart.com/track. Expected delivery 3-4 days.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-30T18:00:00Z",
+   "sender": "VM-HDFCBANK",
+   "body": "Rs 34,500.00 debited from A/c XX4321 on 30-11-26 by NEFT to VPA landlord@okhdfc towards RENT NOV. Avl Bal INR 27,907.53",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-30T15:40:00Z",
+   "sender": "+919886745231",
+   "body": "Dinner at Truffles on Saturday? Their pasta is supposed to be great",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-30T13:25:00Z",
+   "sender": "AD-SWIGGY",
+   "body": "Your Swiggy order from Truffles is on the way. Rider Suresh is 1.2 km away.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-30T11:05:00Z",
+   "sender": "VM-ZERODHA",
+   "body": "Your fund transfer of Rs 25,000 to Zerodha has been received. Available margin: Rs 25,000. Happy investing.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-30T09:30:00Z",
+   "sender": "AD-AJIO",
+   "body": "AJIO End of Season Sale: up to 70% off. Extra 25% on your first order with code AJIO25.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-29T22:05:00Z",
+   "sender": "AD-NETFLIX",
+   "body": "New season alert: your favourite series returns on 12 Dec. Watch now on Netflix.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-29T19:50:00Z",
+   "sender": "VM-AXISBK",
+   "body": "Cash withdrawal of Rs 5,000.00 at AXIS BANK ATM MG ROAD on 29-11-26 from A/c XX9012. Avl Bal INR 95,354.11",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-29T17:15:00Z",
+   "sender": "+919845012345",
+   "body": "Are you free this weekend? We could go to the new cafe near Indiranagar",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-29T14:30:00Z",
+   "sender": "AD-IRCTC",
+   "body": "Your ticket booking PNR 4512882140 is confirmed. Train 22691 RAJDHANI EXP, 25-Dec-2026 20:00. Coach B2 Seat 14.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-29T11:45:00Z",
+   "sender": "VM-SBIINB",
+   "body": "Your OTP for SBI Net Banking is 341902. Valid for 15 mins. Do not share your OTP or password with anyone.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-29T09:00:00Z",
+   "sender": "AD-BESCOM",
+   "body": "Your electricity bill of Rs 1,240 for Nov 2026 is due on 15 Dec 2026. Pay by 15 Dec to avoid disconnection. Pay now: bescom.in/pay",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-28T21:20:00Z",
+   "sender": "AD-AMAZON",
+   "body": "Flat 60% off on home appliances during Amazon Great Indian Festival. Ends tonight. Shop now.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-28T18:40:00Z",
+   "sender": "VM-PHONEPE",
+   "body": "Rs 450.00 sent to VPA ravi.kumar@ybl via PhonePe. UTR 611928374650. Balance Rs 2,880.20",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-28T16:00:00Z",
+   "sender": "AD-DELHIVERY",
+   "body": "Your shipment 11829374655 from Nykaa is out for delivery. Expected by 8 PM today.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-28T13:10:00Z",
+   "sender": "VM-HDFCBANK",
+   "body": "Rs 999.00 debited from A/c XX4321 on 28-11-26 to VPA airtel@paytm (AIRTEL POSTPAID). Avl Bal INR 62,407.53",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-28T10:25:00Z",
+   "sender": "+919812345678",
+   "body": "URGENT: Your electricity connection will be disconnected tonight. Pay immediately at bescom-online-pay.in or call 9098123456.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-27T20:00:00Z",
+   "sender": "AD-ZOMATO",
+   "body": "Order delivered from Meghana Foods. Your order was 31 mins late — we have added 50 credits to your wallet.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-27T17:30:00Z",
+   "sender": "VM-KOTAKB",
+   "body": "Your Kotak Credit Card XX5521 payment of Rs 8,400.00 has been received on 27-11-26. Thank you.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-27T15:00:00Z",
+   "sender": "VM-ICICIBANK",
+   "body": "Rs 2,999.00 debited from your ICICI Bank A/c XX7742 on 27-Nov-26 to VPA myntra@axisbank. Avl Bal Rs 49,739.22",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-27T12:30:00Z",
+   "sender": "+919886745231",
+   "body": "Yes please book the return for the 24th",
+   "direction": "out",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-27T12:15:00Z",
+   "sender": "AD-SWIGGY",
+   "body": "Your Swiggy One membership is active till 26-12-2026. Enjoy free delivery on orders above Rs 199.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-27T09:50:00Z",
+   "sender": "+919886745231",
+   "body": "Got the tickets. PNR is 4512879032. I will forward the PDF tonight.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-26T22:30:00Z",
+   "sender": "VM-YESBNK",
+   "body": "Rs 1,899.00 spent on your YES BANK Card XX8820 at FLIPKART on 26-Nov-26. Available limit Rs 58,100.00",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-26T19:15:00Z",
+   "sender": "AD-HOTSTAR",
+   "body": "Watch the T20 final live on JioHotstar. Free for Jio users. Stream now.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-26T16:45:00Z",
+   "sender": "AD-INDIGO",
+   "body": "IndiGo: your flight 6E-5122 BLR to GOI on 12 Dec is delayed by 40 minutes. New departure 18:20.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-26T13:30:00Z",
+   "sender": "VM-HDFCBANK",
+   "body": "Your HDFC Bank fixed deposit FD 9002134 of Rs 1,00,000 matures on 20-12-2026. Auto-renewal is enabled.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-26T10:00:00Z",
+   "sender": "+919845012345",
+   "body": "Good morning! Did you see the new coffee place near your office?",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-25T21:10:00Z",
+   "sender": "VM-SBIINB",
+   "body": "Rs 2,500.00 credited to A/c XX4409 on 25Nov26 by UPI from ANITHA R. Bal Rs 21,882.90",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-25T18:00:00Z",
+   "sender": "AD-MYNTRA",
+   "body": "Your Myntra order is confirmed. Order ID 6829103746. Expected delivery by 29 Nov.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-25T14:20:00Z",
+   "sender": "VM-PAYTM",
+   "body": "Your Paytm wallet KYC is due for renewal. Complete it by 31 Dec to keep using wallet services. Paytm never asks for OTP.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-25T11:30:00Z",
+   "sender": "AD-TATACLIQ",
+   "body": "Tata CLiQ: Extra 10% off on your first order. Use code WELCOME10. Shop now.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-18T11:15:00Z",
+   "sender": "+919812345678",
+   "body": "Work from home and earn Rs 3,000 daily. No experience needed. WhatsApp 9098123456 to start today.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-15T11:15:00Z",
+   "sender": "VM-SBIINB",
+   "body": "Your SBI account XX4409 has been debited by Rs 4,200.00 on 22Nov26 towards SIP AUTOPAY (MUTUAL FUND). Bal Rs 19,382.90",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-11T11:15:00Z",
+   "sender": "AD-INDIGO",
+   "body": "IndiGo: check-in is now open for your 6E-2143 flight on 20 Dec. Get your boarding pass on the app.",
+   "direction": "in",
+   "sim": "SIM 1"
+  },
+  {
+   "received_at": "2026-11-08T11:15:00Z",
+   "sender": "AD-BIGBASKET",
+   "body": "Your BigBasket order is out for delivery. Expected in 45 minutes.",
+   "direction": "in",
+   "sim": "SIM 1"
+  }
+ ]
+}

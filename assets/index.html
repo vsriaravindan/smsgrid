@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-density="comfortable">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SMSGrid — your messages, sorted</title>
+<meta name="description" content="Self-hosted SMS organizer: sorted inbox, one-tap codes, passbook, reminders and delivery tracking. Offline-capable, no accounts.">
+<meta name="theme-color" content="#0F6CBD">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <symbol id="i-inbox" viewBox="0 0 24 24"><path d="M4.6 4.8h14.8l2.1 8.2v6.2H2.5v-6.2z"/><path d="M2.8 13h5.1l1.4 2.4h5.4l1.4-2.4h5.1"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.7l2.62 5.31 5.86.85-4.24 4.13 1 5.84L12 17.08l-5.24 2.75 1-5.84L3.52 9.86l5.86-.85z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="6.6"/><path d="M15.4 15.4L20.5 20.5"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="M9.2 4.2L7.4 19.8M16.6 4.2l-1.8 15.6M4.2 9h15.6M3.6 15h15.6"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="3" y="5.6" width="18" height="13.4" rx="2.6"/><path d="M3 9.6h18"/><circle cx="17.1" cy="14.6" r="1.3"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6.2 9.4a5.8 5.8 0 0 1 11.6 0c0 4.6 1.9 5.8 1.9 5.8H4.3s1.9-1.2 1.9-5.8z"/><path d="M9.9 18.6a2.2 2.2 0 0 0 4.2 0"/></symbol>
+    <symbol id="i-package" viewBox="0 0 24 24"><path d="M12 3.2l8.2 4.4v8.8L12 20.8l-8.2-4.4V7.6z"/><path d="M3.8 7.6L12 12l8.2-4.4M12 12v8.8"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7.4h10M18 7.4h2M4 16.6h2M10 16.6h10"/><circle cx="15.8" cy="7.4" r="2.2"/><circle cx="8.2" cy="16.6" r="2.2"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.1"/><path d="M12 3.4v2.3M12 18.3v2.3M3.4 12h2.3M18.3 12h2.3M5.9 5.9l1.6 1.6M16.5 16.5l1.6 1.6M18.1 5.9l-1.6 1.6M7.5 16.5l-1.6 1.6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.6" y="8.6" width="11.4" height="11.4" rx="2.4"/><path d="M15.6 5.4A2.4 2.4 0 0 0 13.2 3H6.4A2.4 2.4 0 0 0 4 5.4v6.8a2.4 2.4 0 0 0 2.4 2.4"/></symbol>
+    <symbol id="i-archive" viewBox="0 0 24 24"><rect x="3.2" y="4.2" width="17.6" height="4.4" rx="1.4"/><path d="M5 8.6v10.2a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8.6M9.8 12.6h4.4"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4.2 6.8h15.6M9.2 6.8V4.4h5.6v2.4M6.6 6.8l.9 13h9l.9-13M10.2 10.8v5.6M13.8 10.8v5.6"/></symbol>
+    <symbol id="i-block" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.4"/><path d="M6.1 6.1l11.8 11.8"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M4.4 12.6l5.1 5.2L19.7 6.4"/></symbol>
+    <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="M8.2 12.2l2.7 2.8 5-5.6"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="M14.6 5.8L8.4 12l6.2 6.2"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="M9.4 5.8L15.6 12l-6.2 6.2"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="M5.8 9.4L12 15.6l6.2-6.2"/></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24"><circle cx="5.6" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="18.4" cy="12" r="1.5"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3.8v10.6M8 10.6l4 4 4-4M4.4 19.8h15.2"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 14.6V4M8 8l4-4 4 4M4.4 19.8h15.2"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4.6v14.8M4.6 12h14.8"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M19.6 12a7.6 7.6 0 1 1-2.3-5.4"/><path d="M19.8 4.4v4.2h-4.2"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4.2l8.4 15.2H3.6z"/><path d="M12 9.6v4.2"/><circle cx="12" cy="16.9" r=".9" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="M12 11v5.4"/><circle cx="12" cy="8.1" r=".95" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M18.5 5.5l-1.7 1.7M7.2 16.8l-1.7 1.7"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.4A8.6 8.6 0 0 1 9.6 4a8.6 8.6 0 1 0 10.4 10.4z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="M12 7.4V12l3.2 2"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3.4l7 3v5.2c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6.4z"/><path d="M9.2 12l2 2 3.6-4"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4.2h5.8V10"/><path d="M19.4 4.6L11 13"/><path d="M17.8 13.6v5.2a1 1 0 0 1-1 1H5.6a1 1 0 0 1-1-1V7.6a1 1 0 0 1 1-1h5.2"/></symbol>
+    <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3.8 5.8h16.4l-6.4 7.4v6l-3.6 1.6v-7.6z"/></symbol>
+    <symbol id="i-command" viewBox="0 0 24 24"><path d="M9 9h6v6H9z"/><path d="M9 9H7.2a2.2 2.2 0 1 1 2.2-2.2V9M15 9h1.8a2.2 2.2 0 1 0-2.2-2.2V9M9 15H7.2a2.2 2.2 0 1 0 2.2 2.2V15M15 15h1.8a2.2 2.2 0 1 1-2.2 2.2V15"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.6" width="18" height="12.8" rx="2.4"/><path d="M3.8 7.2L12 12.8l8.2-5.6"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M11.4 3.6H20v8.6l-8.6 8.6-8.6-8.6z"/><circle cx="16.4" cy="7.6" r="1.3"/></symbol>
+    <symbol id="i-star-filled" viewBox="0 0 24 24"><path d="M12 3.7l2.62 5.31 5.86.85-4.24 4.13 1 5.84L12 17.08l-5.24 2.75 1-5.84L3.52 9.86l5.86-.85z" fill="currentColor"/></symbol>
+  </defs>
+</svg>
+
+<div class="app" id="app">
+  <header class="topbar">
+    <button class="icon-btn only-compact" id="menu-btn" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="rail">
+      <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+    </button>
+    <a class="brand" href="#/" aria-label="SMSGrid home">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+      <span class="brand-name">SMSGrid</span>
+    </a>
+    <form class="searchbar" id="search-form" role="search" autocomplete="off">
+      <svg class="icon searchbar-icon" aria-hidden="true"><use href="#i-search"/></svg>
+      <input id="search-input" type="search" name="q" placeholder="Search messages, senders, amounts" aria-label="Search messages" spellcheck="false">
+      <kbd class="searchbar-kbd" aria-hidden="true">/</kbd>
+      <button class="icon-btn searchbar-clear" id="search-clear" type="button" aria-label="Clear search" hidden>
+        <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </form>
+    <div class="topbar-actions">
+      <button class="icon-btn" id="theme-btn" type="button" aria-label="Switch theme">
+        <svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg>
+      </button>
+      <button class="icon-btn only-compact" id="install-btn" type="button" aria-label="Install SMSGrid" hidden>
+        <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+      </button>
+      <button class="icon-btn" id="help-btn" type="button" aria-label="Keyboard shortcuts and help" aria-keyshortcuts="?">
+        <svg class="icon" aria-hidden="true"><use href="#i-command"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="banner offline-banner" id="offline-banner" role="status" hidden>
+    <svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg>
+    <span>You are offline. Cached pages still work; changes will fail until the connection returns.</span>
+  </div>
+  <div class="banner backend-banner" id="backend-banner" role="alert" hidden>
+    <svg class="icon" aria-hidden="true"><use href="#i-alert"/></svg>
+    <span id="backend-banner-text">The SMSGrid service is not reachable.</span>
+    <button class="btn btn-sm" id="backend-retry" type="button">Retry</button>
+  </div>
+
+  <div class="shell" id="shell">
+    <aside class="rail" id="rail" aria-label="Mailbox navigation">
+      <nav class="rail-nav" id="rail-nav"></nav>
+      <div class="rail-foot" id="rail-foot"></div>
+    </aside>
+    <div class="rail-scrim" id="rail-scrim" hidden></div>
+    <main class="main" id="view" tabindex="-1"></main>
+  </div>
+
+  <nav class="tabbar" id="tabbar" aria-label="Primary, compact">
+    <a href="#/" data-tab="inbox"><svg class="icon" aria-hidden="true"><use href="#i-inbox"/></svg><span>Inbox</span></a>
+    <a href="#/codes" data-tab="codes"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg><span>Codes</span></a>
+    <a href="#/money" data-tab="money"><svg class="icon" aria-hidden="true"><use href="#i-wallet"/></svg><span>Money</span></a>
+    <a href="#/reminders" data-tab="reminders"><svg class="icon" aria-hidden="true"><use href="#i-bell"/></svg><span>Reminders</span></a>
+    <button type="button" id="tab-more"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg><span>More</span></button>
+  </nav>
+</div>
+
+<div class="toasts" id="toasts" role="status" aria-live="polite" aria-relevant="additions"></div>
+
+<div class="boot" id="boot">
+  <div class="boot-inner">
+    <span class="brand-mark brand-mark-lg" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+    <p class="boot-text">Starting SMSGrid…</p>
+  </div>
+</div>
+
+<dialog class="dialog help-dialog" id="help-dialog" aria-labelledby="help-title">
+  <form method="dialog" class="dialog-head">
+    <h2 id="help-title">Keyboard &amp; help</h2>
+    <button class="icon-btn" value="close" aria-label="Close help">
+      <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+    </button>
+  </form>
+  <div class="dialog-body">
+    <p class="hint">Shapes that explain the app:</p>
+    <dl class="shortcut-list">
+      <div><dt><kbd>/</kbd></dt><dd>Focus search</dd></div>
+      <div><dt><kbd>j</kbd> <kbd>k</kbd></dt><dd>Next / previous message</dd></div>
+      <div><dt><kbd>Enter</kbd></dt><dd>Open selected conversation</dd></div>
+      <div><dt><kbd>e</kbd></dt><dd>Archive the open conversation</dd></div>
+      <div><dt><kbd>s</kbd></dt><dd>Star / unstar the open message</dd></div>
+      <div><dt><kbd>g</kbd> then <kbd>i</kbd></dt><dd>Go to inbox</dd></div>
+      <div><dt><kbd>g</kbd> then <kbd>c</kbd></dt><dd>Go to codes</dd></div>
+      <div><dt><kbd>g</kbd> then <kbd>m</kbd></dt><dd>Go to money</dd></div>
+      <div><dt><kbd>?</kbd></dt><dd>This dialog</dd></div>
+      <div><dt><kbd>Esc</kbd></dt><dd>Close dialog, clear search, leave conversation</dd></div>
+    </dl>
+    <p class="hint">SMSGrid reads, classifies and stores everything locally. Nothing leaves this
+      machine; there is no account and no sync service.</p>
+  </div>
+</dialog>
+
+<script>
+  // Show the boot screen only long enough to be useful; app.js replaces it.
+  window.__smsgridBootAt = Date.now();
+</script>
+</body>
+</html>

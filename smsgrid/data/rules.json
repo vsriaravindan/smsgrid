@@ -1,0 +1,704 @@
+{
+  "version": 1,
+  "senders": [
+    {
+      "pattern": "^[A-Z]{2}-(?:HDFC(?:BANK|BK)?)$",
+      "category": "transaction",
+      "name": "HDFC Bank",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:HDFCCC|HDFCCARD)$",
+      "category": "transaction",
+      "name": "HDFC Credit Card",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:ICICI(?:BANK|B)?)$",
+      "category": "transaction",
+      "name": "ICICI Bank",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:SBIINB|SBIN|SBI|SBICARD|SBICRD)$",
+      "category": "transaction",
+      "name": "State Bank of India",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:AXISBK|AXISB|AXISBNK|AXIS)$",
+      "category": "transaction",
+      "name": "Axis Bank",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:KOTAKB|KOTAK|KOTKBK)$",
+      "category": "transaction",
+      "name": "Kotak Mahindra Bank",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:YESBNK|YESBANK|YBL)$",
+      "category": "transaction",
+      "name": "Yes Bank",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:IDFCBK|IDFCFIRST|IDFC)$",
+      "category": "transaction",
+      "name": "IDFC First Bank",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:BOBSMS|BOBCARD|BANKOFBARODA|BARODA)$",
+      "category": "transaction",
+      "name": "Bank of Baroda",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:CANBNK|CANARABANK|CANARA)$",
+      "category": "transaction",
+      "name": "Canara Bank",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:UNIONBANK|UBIN)$",
+      "category": "transaction",
+      "name": "Union Bank of India",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:RBLBANK|RBL)$",
+      "category": "transaction",
+      "name": "RBL Bank",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:FEDBNK|FEDERAL)$",
+      "category": "transaction",
+      "name": "Federal Bank",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:INDUSIND|INDUS)$",
+      "category": "transaction",
+      "name": "IndusInd Bank",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:AMEX|AMEXIN)$",
+      "category": "transaction",
+      "name": "American Express",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:CITIBANK|CITI)$",
+      "category": "transaction",
+      "name": "Citi Bank",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:HSBC|HSBCIN)$",
+      "category": "transaction",
+      "name": "HSBC India",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:SCBANK|STANCHART)$",
+      "category": "transaction",
+      "name": "Standard Chartered",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-[A-Z]*BANK[A-Z]*$",
+      "category": "transaction",
+      "name": "Bank",
+      "weight": 5.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-[A-Z]*BNK[A-Z]*$",
+      "category": "transaction",
+      "name": "Bank",
+      "weight": 5.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:PAYTM|PYTM|PAYTMBANK|PAYTMBNK)$",
+      "category": "transaction",
+      "name": "Paytm",
+      "weight": 7.5
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:PHONEPE|PHNPE|PHPE)$",
+      "category": "transaction",
+      "name": "PhonePe",
+      "weight": 7.5
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:GPAY|GOOGLEPAY|GOOGLE)$",
+      "category": "transaction",
+      "name": "Google Pay",
+      "weight": 7.5
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:CRED|CREDAPP)$",
+      "category": "transaction",
+      "name": "CRED",
+      "weight": 7.5
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:MOBIKWIK|MBKWIK)$",
+      "category": "transaction",
+      "name": "MobiKwik",
+      "weight": 7.5
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:FREECHARGE|FRCHRG)$",
+      "category": "transaction",
+      "name": "Freecharge",
+      "weight": 7.5
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:AMZPAY|AMAZONPAY)$",
+      "category": "transaction",
+      "name": "Amazon Pay",
+      "weight": 7.5
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:ZERODHA|ZERODH|KITE)$",
+      "category": "transaction",
+      "name": "Zerodha",
+      "weight": 6.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:GROWW|GRWW)$",
+      "category": "transaction",
+      "name": "Groww",
+      "weight": 6.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:UPSTOX|UPSTX)$",
+      "category": "transaction",
+      "name": "Upstox",
+      "weight": 6.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:ANGELONE|ANGELBK)$",
+      "category": "transaction",
+      "name": "Angel One",
+      "weight": 6.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:BLUEDART|BLUDRT|BDT)$",
+      "category": "order",
+      "name": "Blue Dart",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:DELHIVERY|DELHRY|DELIVERY)$",
+      "category": "order",
+      "name": "Delhivery",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:DTDC|DTDCC)$",
+      "category": "order",
+      "name": "DTDC",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:EKART|EKRT)$",
+      "category": "order",
+      "name": "Ekart",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:XPRESSBEES|XPRSBEE)$",
+      "category": "order",
+      "name": "XpressBees",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:SHADOWFAX|SHDFX)$",
+      "category": "order",
+      "name": "Shadowfax",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:INDIApost|IPOST|INDIAPOST)$",
+      "category": "order",
+      "name": "India Post",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:FEDEX|FDX)$",
+      "category": "order",
+      "name": "FedEx",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:DHL|DHLEXPRESS)$",
+      "category": "order",
+      "name": "DHL",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:ARAMEX|ARMX)$",
+      "category": "order",
+      "name": "Aramex",
+      "weight": 8.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:AMAZON|AMZN|AMZIN|AMAZONIN)$",
+      "category": "order",
+      "name": "Amazon",
+      "weight": 4.5
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:FLIPKART|FLPKRT|FKART)$",
+      "category": "order",
+      "name": "Flipkart",
+      "weight": 4.5
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:MYNTRA|MYNTRAIN)$",
+      "category": "order",
+      "name": "Myntra",
+      "weight": 4.5
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:AJIO|AJIOIN)$",
+      "category": "order",
+      "name": "Ajio",
+      "weight": 4.5
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:NYKAA|NYKAAIN)$",
+      "category": "order",
+      "name": "Nykaa",
+      "weight": 4.5
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:MEESHO|MSHO)$",
+      "category": "order",
+      "name": "Meesho",
+      "weight": 4.5
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:SNAPDEAL|SNPDL)$",
+      "category": "order",
+      "name": "Snapdeal",
+      "weight": 4.5
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:TATACLIQ|TATACLQ)$",
+      "category": "order",
+      "name": "Tata Cliq",
+      "weight": 4.5
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:CROMA|CROMAIN)$",
+      "category": "order",
+      "name": "Croma",
+      "weight": 4.5
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:RELDIGITAL|RELIANCEDIG)$",
+      "category": "order",
+      "name": "Reliance Digital",
+      "weight": 4.5
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:SWIGGY|SWGY)$",
+      "category": "order",
+      "name": "Swiggy",
+      "weight": 4.5
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:ZOMATO|ZOMTO)$",
+      "category": "order",
+      "name": "Zomato",
+      "weight": 4.5
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:EATFIT|EATF)$",
+      "category": "order",
+      "name": "EatFit",
+      "weight": 4.5
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:DOMINOS|DOMINO)$",
+      "category": "order",
+      "name": "Domino's",
+      "weight": 4.5
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:BOX8|BOXEIGHT)$",
+      "category": "order",
+      "name": "Box8",
+      "weight": 4.5
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:IRCTC|IRCTCO|IRCTCIN)$",
+      "category": "order",
+      "name": "IRCTC",
+      "weight": 5.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:INDIGO|6E|GOINDIGO)$",
+      "category": "order",
+      "name": "IndiGo",
+      "weight": 5.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:UBER|UBERIN)$",
+      "category": "order",
+      "name": "Uber",
+      "weight": 5.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:OLA|OLACABS|OLAIN)$",
+      "category": "order",
+      "name": "Ola",
+      "weight": 5.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:RAPIDO|RAPIDOIN)$",
+      "category": "order",
+      "name": "Rapido",
+      "weight": 5.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:REDBUS|REDBUSIN)$",
+      "category": "order",
+      "name": "RedBus",
+      "weight": 5.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:ABHIBUS|ABHIB)$",
+      "category": "order",
+      "name": "AbhiBus",
+      "weight": 5.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:MAKEMYTRIP|MMT)$",
+      "category": "order",
+      "name": "MakeMyTrip",
+      "weight": 5.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:GOIBIBO|GOIBIB)$",
+      "category": "order",
+      "name": "Goibibo",
+      "weight": 5.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:CLEARTRIP|CLTRP)$",
+      "category": "order",
+      "name": "Cleartrip",
+      "weight": 5.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:AIRINDIA|AIRIND)$",
+      "category": "order",
+      "name": "Air India",
+      "weight": 5.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:VISTARA|VISTRA)$",
+      "category": "order",
+      "name": "Vistara",
+      "weight": 5.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:SPICEJET|SPJT)$",
+      "category": "order",
+      "name": "SpiceJet",
+      "weight": 5.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:AKASA|AKASAIR)$",
+      "category": "order",
+      "name": "Akasa Air",
+      "weight": 5.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:RAILYATRI|RLYTRI)$",
+      "category": "order",
+      "name": "Railyatri",
+      "weight": 5.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:JIO|JIOSMS|RJIO|JIOIN)$",
+      "category": "promotion",
+      "name": "Jio",
+      "weight": 4.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:AIRTEL|AIRTELWY|AIRTELIN)$",
+      "category": "promotion",
+      "name": "Airtel",
+      "weight": 4.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:VI|VODA|IDEA|VODAFONE)$",
+      "category": "promotion",
+      "name": "Vi",
+      "weight": 4.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:BSNL|BSNLIN)$",
+      "category": "promotion",
+      "name": "BSNL",
+      "weight": 4.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:NETFLIX|NFLX)$",
+      "category": "promotion",
+      "name": "Netflix",
+      "weight": 4.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:HOTSTAR|JIOHOTSTAR|DISNEYPLUS)$",
+      "category": "promotion",
+      "name": "JioHotstar",
+      "weight": 4.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:AMZNPRIME|PRIMEVIDEO|PRIME)$",
+      "category": "promotion",
+      "name": "Prime Video",
+      "weight": 4.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:SPOTIFY|SPTFY)$",
+      "category": "promotion",
+      "name": "Spotify",
+      "weight": 4.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:SONYLIV|SNYLIV)$",
+      "category": "promotion",
+      "name": "SonyLIV",
+      "weight": 4.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-(?:ZEE5|ZEE5IN)$",
+      "category": "promotion",
+      "name": "Zee5",
+      "weight": 4.0
+    },
+    {
+      "pattern": "^(?:\\+?91[\\s-]?)?[6-9]\\d{9}$",
+      "category": "personal",
+      "name": "Personal contact",
+      "weight": 1.0
+    },
+    {
+      "pattern": "^(?:\\+?91[\\s-]?)?0?[6-9]\\d{9}$",
+      "category": "personal",
+      "name": "Personal contact",
+      "weight": 1.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-[A-Z0-9]{4,8}$",
+      "category": "promotion",
+      "name": "Brand",
+      "weight": 2.0
+    },
+    {
+      "pattern": "^[A-Z]{2}-[A-Z]{4,5}$",
+      "category": "promotion",
+      "name": "Brand",
+      "weight": 1.5
+    }
+  ],
+  "body": [
+    {
+      "pattern": "\\b(?:debited|debit|withdrawn|withdrawal|spent|paid|purchase[sd]?|txn of|transferred)\\b",
+      "category": "transaction",
+      "weight": 3.0
+    },
+    {
+      "pattern": "\\b(?:credited|credit|deposited|refund(?:ed)?|reversed|cashback received)\\b",
+      "category": "transaction",
+      "weight": 3.0
+    },
+    {
+      "pattern": "\\b(?:avl|available|closing)\\s*(?:bal|balance)\\b",
+      "category": "transaction",
+      "weight": 3.0
+    },
+    {
+      "pattern": "\\ba[/.]?c\\s*(?:no\\.?|number|ending)?\\s*(?:[xX*#]+|\\d{2,4})?\\s*(?:[xX*#]+|\\d{3,4})\\b",
+      "category": "transaction",
+      "weight": 2.0
+    },
+    {
+      "pattern": "\\b(?:upi|imps|neft|rtgs|nach|mandate|autopay|e-mandate)\\b",
+      "category": "transaction",
+      "weight": 2.0
+    },
+    {
+      "pattern": "\\b(?:card|cc)\\s*(?:no\\.?)?\\s*(?:ending|xx|\\*+)",
+      "category": "transaction",
+      "weight": 2.0
+    },
+    {
+      "pattern": "\\b(?:emi|minimum due|total due|bill generated|statement)\\b",
+      "category": "transaction",
+      "weight": 1.5
+    },
+    {
+      "pattern": "(?:rs\\.?|inr|₹)\\s?\\d[\\d,]*(?:\\.\\d{1,2})?",
+      "category": "transaction",
+      "weight": 1.0
+    },
+    {
+      "pattern": "\\b(?:txn|ref|rrn)\\s*(?:id|no\\.?|ref)?\\s*[:#]?\\s*\\d{6,}",
+      "category": "transaction",
+      "weight": 1.0
+    },
+    {
+      "pattern": "\\b(?:salary|interest credited|dividend)\\b",
+      "category": "transaction",
+      "weight": 2.0
+    },
+    {
+      "pattern": "\\b(?:out for delivery|delivered|delivery attempt|shipped|dispatched|in transit|arriving|reached (?:your )?(?:city|hub)|picked up)\\b",
+      "category": "order",
+      "weight": 3.0
+    },
+    {
+      "pattern": "\\b(?:order|awb|tracking|consignment|shipment|parcel)\\s*(?:no\\.?|id|#|number)?\\s*[:#]?\\s*[A-Z0-9]{6,}",
+      "category": "order",
+      "weight": 2.5
+    },
+    {
+      "pattern": "\\b(?:courier|parcel|shipment|logistics|warehouse|hub)\\b",
+      "category": "order",
+      "weight": 3.0
+    },
+    {
+      "pattern": "\\b(?:pnp|pnr|booking|ticket|coach|seat|berth|boarding|check-?in|gate|terminal)\\b",
+      "category": "order",
+      "weight": 2.0
+    },
+    {
+      "pattern": "\\bscheduled (?:for )?(?:delivery|pickup)\\b",
+      "category": "order",
+      "weight": 2.5
+    },
+    {
+      "pattern": "\\b(?:your )?(?:order|package|cab|ride|trip) (?:is|has been)\\b",
+      "category": "order",
+      "weight": 2.0
+    },
+    {
+      "pattern": "\\b(?:train|flight|bus|pnr)\\b",
+      "category": "order",
+      "weight": 1.5
+    },
+    {
+      "pattern": "\\b(?:offer|offers|cashback|discount|coupon|deal|sale|mega sale|clearance)\\b",
+      "category": "promotion",
+      "weight": 3.0
+    },
+    {
+      "pattern": "\\b\\d{1,2}%\\s*(?:off|discount|cashback)\\b|\\bflat\\s+(?:rs\\.?\\s?)?\\d+",
+      "category": "promotion",
+      "weight": 2.5
+    },
+    {
+      "pattern": "\\b(?:save up to|lowest price|best price|limited period|limited time|last day|hurry|shop now|buy now|book now|grab)\\b",
+      "category": "promotion",
+      "weight": 2.5
+    },
+    {
+      "pattern": "\\b(?:t&c|terms (?:and|&) conditions|unsubscribe|opt[- ]out|reply stop|to stop receiving|download the app|use code)\\b",
+      "category": "promotion",
+      "weight": 2.0
+    },
+    {
+      "pattern": "\\b(?:no cost emi|free delivery|extra \\d+%|win up to)\\b",
+      "category": "promotion",
+      "weight": 2.0
+    },
+    {
+      "pattern": "\\b(?:recharge|pack|plan|data|unlimited|OTT bundle)\\b",
+      "category": "promotion",
+      "weight": 1.5
+    },
+    {
+      "pattern": "\\b(?:you have won|winner|congratulations you|lucky draw|lottery|jackpot|prize money|claim your (?:prize|reward))\\b",
+      "category": "spam",
+      "weight": 4.5
+    },
+    {
+      "pattern": "\\b(?:kyc (?:is )?(?:pending|expired|suspended)|account (?:will be |is )?(?:blocked|suspended|frozen)|pan (?:update|link)|re-?activate your account)\\b",
+      "category": "spam",
+      "weight": 4.0
+    },
+    {
+      "pattern": "\\b(?:share (?:the )?otp|send (?:the )?otp|otp to this|verify your (?:account|kyc|card)|bank officer|click (?:this|the) link to (?:verify|update))\\b",
+      "category": "spam",
+      "weight": 4.0
+    },
+    {
+      "pattern": "\\b(?:earn (?:rs\\.?\\s?)?\\d+|work from home|part[- ]time job|daily income|investment plan|guaranteed returns|double your money)\\b",
+      "category": "spam",
+      "weight": 3.0
+    },
+    {
+      "pattern": "\\b(?:urgent|immediately|final warning|last chance|act now)\\b",
+      "category": "spam",
+      "weight": 1.5
+    },
+    {
+      "pattern": "https?://\\S+",
+      "category": "spam",
+      "weight": 1.0
+    },
+    {
+      "pattern": "\\b(?:call me|ring me|are you (?:free|coming|awake)|where are you|reached home|reach(?:ed)? (?:home|office)|see you|let'?s meet|dinner at|lunch at|pick me up|on my way)\\b",
+      "category": "personal",
+      "weight": 3.0
+    },
+    {
+      "pattern": "\\b(?:happy birthday|good morning|good night|miss you|love you|congrats|congratulations)\\b",
+      "category": "personal",
+      "weight": 2.0
+    },
+    {
+      "pattern": "\\b(?:mom|dad|amma|appa|anna|akka|bro|sis|uncle|aunty)\\b",
+      "category": "personal",
+      "weight": 1.0
+    },
+    {
+      "pattern": "\\b(?:shall i|can you|please send|did you|what time|let me know)\\b",
+      "category": "personal",
+      "weight": 1.0
+    }
+  ],
+  "negations": [
+    {
+      "pattern": "\\b(?:do not|never|dont|don't)\\s+share\\b",
+      "category": "spam",
+      "weight": -3.0
+    },
+    {
+      "pattern": "\\b(?:do not|never)\\s+(?:click|reply|transfer)\\b",
+      "category": "promotion",
+      "weight": -1.0
+    },
+    {
+      "pattern": "\\b(?:no|zero)\\s+(?:charges|fee|cost)\\b",
+      "category": "transaction",
+      "weight": -0.5
+    },
+    {
+      "pattern": "\\bnot\\s+(?:a\\s+)?(?:promotion|promotional|spam|marketing)\\b",
+      "category": "promotion",
+      "weight": -2.0
+    }
+  ]
+}
