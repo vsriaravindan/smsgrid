@@ -1,6 +1,7 @@
 /* views/reminders.js — Today / This week / Later, snooze + done. */
 
 import { get, patch } from '../api.js';
+import { state } from '../state.js';
 import {
   h, icon, clear, money, absoluteTime, dueLabel, toast, toastError, emptyState,
   skeletonCard, plural,

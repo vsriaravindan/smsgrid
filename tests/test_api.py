@@ -209,6 +209,40 @@ def test_ledger_totals_are_internally_consistent(seeded_client):
     assert isinstance(body["transactions"], list)
 
 
+def test_merchant_rollup_counts_spend_only(seeded_client):
+    """"Top merchants by spend" must not include incoming credits.
+
+    A salary credit used to be summed into the merchant total, so the rollup
+    could exceed the "Spent" KPI and the biggest "merchant" was whoever paid you.
+    """
+    body = seeded_client.get("/api/ledger").json()
+    summary = body["summary"]
+    merchants = body["by_merchant"]
+
+    debits = [t for t in body["transactions"] if t["direction"] == "debit"]
+    expected = round(sum(t["amount"] for t in debits), 2)
+
+    for row in merchants:
+        assert row["amount"] >= 0
+        # each merchant's spend is the sum of only its debit rows
+        own = round(sum(t["amount"] for t in debits if (t.get("merchant") or "Unknown") == row["name"]), 2)
+        assert abs(row["amount"] - own) < 0.01, f"{row['name']}: {row['amount']} != {own}"
+
+    # the rollup can never exceed total spend (it is limited to the top 12, so
+    # equality is not guaranteed, but exceeding the KPI is always wrong)
+    top12 = round(sum(r["amount"] for r in merchants), 2)
+    assert top12 <= expected + 0.01, f"rollup {top12} exceeds spend {expected}"
+
+
+def test_category_rollup_counts_spend_only(seeded_client):
+    body = seeded_client.get("/api/ledger").json()
+    debits = [t for t in body["transactions"] if t["direction"] == "debit"]
+    for row in body["by_category"]:
+        own = round(sum(t["amount"] for t in debits if t["category"] == row["name"]), 2)
+        assert abs(row["amount"] - own) < 0.01, f"{row['name']}: {row['amount']} != {own}"
+        assert row["amount"] > 0
+
+
 def test_reminders_can_be_snoozed_and_done(seeded_client):
     items = seeded_client.get("/api/reminders").json()["items"]
     assert items

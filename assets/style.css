@@ -256,6 +256,7 @@ svg {
 /* ---------- app shell ---------- */
 .app {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   grid-template-rows: var(--topbar-h) auto minmax(0, 1fr);
   height: 100vh;
   height: 100dvh;
@@ -1799,6 +1800,13 @@ svg {
   border: 1px solid var(--border);
   border-radius: var(--r-lg);
   box-shadow: var(--shadow-1);
+  /* A card placed in a grid/flex track sizes to its min-content by default.
+     One long unbreakable string inside (a classifier regex running in a <code>
+     element) then stretched the whole track to its full width, so the Rules
+     page rendered 18,981px-wide cards off the side of the screen. Every card
+     is a box that should shrink with its parent, so opt out of that rule
+     globally instead of patching each call site. */
+  min-width: 0;
 }
 
 .grid {

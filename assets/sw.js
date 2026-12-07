@@ -1,6 +1,6 @@
 /* SMSGrid service worker — caches the app shell so the UI opens offline.
    API traffic is never cached: stale messages would be a lie. */
-const VERSION = 'smsgrid-v1';
+const VERSION = 'smsgrid-v2';
 const SHELL = [
   '/',
   '/index.html',
@@ -61,18 +61,20 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
+  // Network-first. This used to be cache-first, which pinned every visitor to
+  // the CSS/JS that happened to be live on their first visit: a shipped bug fix
+  // never reached anyone who had opened the app before, and the cache only
+  // changed if VERSION was hand-edited. The cache is now the offline fallback,
+  // not the source of truth.
   event.respondWith(
-    caches.match(request).then((hit) => {
-      if (hit) return hit;
-      return fetch(request)
-        .then((response) => {
-          if (response.ok && response.type === 'basic') {
-            const copy = response.clone();
-            caches.open(VERSION).then((cache) => cache.put(request, copy)).catch(() => undefined);
-          }
-          return response;
-        })
-        .catch(() => Response.error());
-    }),
+    fetch(request)
+      .then((response) => {
+        if (response.ok && response.type === 'basic') {
+          const copy = response.clone();
+          caches.open(VERSION).then((cache) => cache.put(request, copy)).catch(() => undefined);
+        }
+        return response;
+      })
+      .catch(() => caches.match(request).then((hit) => hit || Response.error())),
   );
 });

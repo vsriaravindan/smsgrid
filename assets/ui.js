@@ -49,8 +49,21 @@ function applyProps(node, props) {
         for (const [k, v] of Object.entries(value)) if (v !== null && v !== undefined) node.dataset[k] = String(v);
         break;
       case 'style':
-        if (typeof value === 'string') node.style.cssText = value;
-        else for (const [k, v] of Object.entries(value)) if (v !== null) node.style.setProperty(k, String(v));
+        if (typeof value === 'string') {
+          node.style.cssText = value;
+        } else {
+          for (const [k, v] of Object.entries(value)) {
+            if (v === null || v === undefined) continue;
+            // setProperty() only understands CSS property names, so a caller
+            // writing {flexDirection: 'column'} was silently dropped — many
+            // layouts quietly rendered as the CSS default. Accept camelCase
+            // (the form every call site already uses) by converting it.
+            const prop = k.startsWith('--') || k.includes('-')
+              ? k
+              : k.replace(/[A-Z]/g, (m) => `-${m.toLowerCase()}`);
+            node.style.setProperty(prop, String(v));
+          }
+        }
         break;
       case 'value':
       case 'checked':

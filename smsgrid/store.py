@@ -587,19 +587,34 @@ def ledger(
         params,
     ).fetchone()
 
+    # Both rollups are labelled "by spend" in the UI, so they must count debits
+    # only. Summing credits in made an incoming ₹50k salary look like the user
+    # had spent it at that merchant, and the rollup total exceeded the "Spent"
+    # KPI. Credits per merchant are reported separately instead of being mixed.
     by_merchant = con.execute(
         f"""
-        SELECT COALESCE(x.merchant, 'Unknown') AS name, COALESCE(SUM(x.amount), 0) AS amount, COUNT(*) AS count
+        SELECT COALESCE(x.merchant, 'Unknown') AS name,
+               COALESCE(SUM(CASE WHEN x.direction = 'debit' THEN x.amount END), 0) AS amount,
+               COALESCE(SUM(CASE WHEN x.direction = 'credit' THEN x.amount END), 0) AS credit,
+               SUM(CASE WHEN x.direction = 'debit' THEN 1 ELSE 0 END) AS count,
+               COUNT(*) AS total_count
           FROM transactions x JOIN messages m ON m.id = x.message_id {where}
-         GROUP BY name ORDER BY amount DESC LIMIT 12
+         GROUP BY name
+         HAVING COALESCE(SUM(CASE WHEN x.direction = 'debit' THEN x.amount END), 0) > 0
+             OR COALESCE(SUM(CASE WHEN x.direction = 'credit' THEN x.amount END), 0) > 0
+         ORDER BY amount DESC, credit DESC LIMIT 12
         """,
         params,
     ).fetchall()
     by_category = con.execute(
         f"""
-        SELECT x.category AS name, COALESCE(SUM(x.amount), 0) AS amount, COUNT(*) AS count
+        SELECT x.category AS name,
+               COALESCE(SUM(CASE WHEN x.direction = 'debit' THEN x.amount END), 0) AS amount,
+               SUM(CASE WHEN x.direction = 'debit' THEN 1 ELSE 0 END) AS count
           FROM transactions x JOIN messages m ON m.id = x.message_id {where}
-         GROUP BY x.category ORDER BY amount DESC LIMIT 12
+         GROUP BY x.category
+         HAVING COALESCE(SUM(CASE WHEN x.direction = 'debit' THEN x.amount END), 0) > 0
+         ORDER BY amount DESC LIMIT 12
         """,
         params,
     ).fetchall()
@@ -621,7 +636,14 @@ def ledger(
             "count": int(summary["count"]),
         },
         "by_merchant": [
-            {"name": r["name"], "amount": _r(r["amount"]), "count": int(r["count"])} for r in by_merchant
+            {
+                "name": r["name"],
+                "amount": _r(r["amount"]),
+                "credit": _r(r["credit"]),
+                "count": int(r["count"]),
+                "total_count": int(r["total_count"]),
+            }
+            for r in by_merchant
         ],
         "by_category": [
             {"name": r["name"], "amount": _r(r["amount"]), "count": int(r["count"])} for r in by_category
